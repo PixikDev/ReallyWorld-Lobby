@@ -1,0 +1,15 @@
+# 
+# t.me/reallyworldsdev
+
+Items:
+  selector:
+    name: "&6ВЫБОР СЕРВЕРА &7(ПКМ)"
+    lore: 
+      - "&7Кликни [ПКМ], чтобы открыть меню!"
+    material: compass
+    slot: 0
+    amount: 1
+    enchantments: []
+    flags: []
+    actions:
+      - "[CONSOLE] dm open serverSelector %player_name%"

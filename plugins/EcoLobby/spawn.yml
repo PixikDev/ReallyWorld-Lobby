@@ -1,0 +1,9 @@
+# 
+# t.me/reallyworldsdev
+MAIN:
+  x: 0.5
+  y: 65.0
+  z: 0.5
+  pitch: -0.45
+  yaw: 180.0
+  world: hub

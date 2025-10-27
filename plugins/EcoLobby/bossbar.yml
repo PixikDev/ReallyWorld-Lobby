@@ -1,0 +1,12 @@
+enabled: false
+
+# BossBar update time in seconds
+refresh: 1
+# BossBar occupancy rate
+progress: 100
+
+title: "t.me/reallyworldsdev"
+# https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarColor.html
+color: ORANGE
+# https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/boss/BarStyle.html
+style: SOLID

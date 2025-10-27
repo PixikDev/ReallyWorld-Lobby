@@ -1,0 +1,31 @@
+# 
+# t.me/reallyworldsdev
+id: '0'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: b3cb6453-0d7c-493b-91f5-2912c695d0b2
+world: hub
+location:
+  x: 0.4923317015459758
+  y: 58.0
+  z: -32.44198588028041
+  yaw: -0.7499826
+  pitch: -4.350016
+type: player
+properties:
+  skin_left_leg: 'true'
+  skin_hat: 'true'
+  glow: GOLD
+  skin_cape: 'true'
+  skin_right_sleeve: 'true'
+  skin_right_leg: 'true'
+  skin_jacket: 'true'
+  skin_left_sleeve: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc2MDE3ODcwMjk1MiwKICAicHJvZmlsZUlkIiA6ICJlNjMyYmQ1OTg5YjA0MjU4YTIxYzZlYzE2NGNlNjQ5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJyZWROeWVsbG93IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0YTlhNTMwMGFhYjY1NGMxOWVmZmIxYTA3NGE3Y2ZiNWM3ODJhNGI4OTVkNzI5ODZiYWVhYzdiMDg5YjZhZWQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==;ncFphlMSb5zrasyP6/Ju+lgVzC3YWL1bKk4MgTAx+jtApj2tI4T4iGKl2Xau4by2PgaUVE1OFt0+8bwkR8mTZhpRv5Rrdka7MesuApujiHuhDdHXT+y+89G8ls+PPOeF5SXoylSep1uuaBVLJUtbXRZxMUlnuPo3tMegTqFa0Jxf0cEC+DoWDdK2UIxZtGkirJz7aOQEuoW14VYlGUGYpp8gZTl9wtlvTI5VQl15Yra2Pg+IZqGvWSGKXURH6+MDy6na+jyebnz6e+pTnjan/+Fc9V5d/2lrxjqvMtgXJMEeJoz91BYzgNj6In6KS93CaDT/tOgkStRwAm7j2+zPUU5NIgDun00YHwLuRWB7PN4fvj5xW8XTOfCP1KhYK801Phy+LO5c/urH1W7jetV36ssF1Gd7zaZHY6diXOZoa6KNXSVgm8cwd/TFgvfsyLRas3BNhWi8C1UPymiQUidjmAjEL5f2FNh7Abzzk9Ltsg+KXeJs9PAOVcIbnQoSFNCbCdpEDUupSGKWJZYE45wRnVaYYq/COemLnzJi/T7nhvvM9XeWNDF7/TMfaP4f26DTq63QDs9WS6aHqa4+ausH3YmCgNPYZcbGYlPnYv7cxIp2MsoJCEypsUsPatH0B1M2onb0mVgrE0G6xY1PYEt4EA5Tf9mm+InHLDrs7OkVJzA=;
+hologram:
+  lines:
+  - '&fОнлайн: &6&l%bungee_grief%&8/&6&l9000'
+  - '&6&lГРИФ ВЫЖИВАНИЕ'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBzZXJ2ZXJTZWxlY3RvciAlcGxheWVyX25hbWUl;1000;ANY_CLICK;0

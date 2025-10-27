@@ -1,0 +1,24 @@
+location: hub:0,508:68,800:-3,498
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lREALLYWORLD'
+  - content: ''
+  - content: '&fУважаемый, &c&l%player_name%&f, приветствуем вас на нашем'
+  - content: '&fуютном проекте! Мы очень рады, что вы'
+  - content: '&fвыбрали нас, среди всех других серверов.'
+  - content: '&fНадеемся, что вы у нас задержитесь.'
+  - content: ''
+  - content: '&bДля начала игры&f, откройте меню компаса,'
+  - content: '&fвыберите один из режимов или нажмите на NPC'
+  - content: ''
+  - content: '&fНАШ САЙТ: &A&LREALLYWORLD.RU'
+  - content: '&fНАШ ФОРУМ: &B&LF.REALLYWORLD.RU'
+  - content: '&fНАШ ВК: &E&LVK.COM/REALLYWORLDS'
+    height: 0.3
+  actions: {}

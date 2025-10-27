@@ -1,0 +1,20 @@
+enabled: true
+# 
+# t.me/reallyworldsdev
+refresh: 1
+header:
+  - '                                           '
+  - '&6&LREALLYWORLD'
+  - '&7Вы находитесь в: &E&lLobby'
+  - ''
+  - ''
+footer:
+  - ''
+  - ''
+  - '&7Группа: &fvk.com/reallyworlds'
+  - '&7Телеграм: &ft.me/rwinfo'
+  - '&7Сайт: &freallyworld.me'
+  - ''
+
+tabPrefix: ""
+tabSuffix: ""

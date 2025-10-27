@@ -1,0 +1,10 @@
+# 
+# t.me/reallyworldsdev
+
+debug: HIGHEST
+check_updates: true
+gui_menus:
+  serverSelector:
+    file: server.yml
+  serverGrief:
+    file: impl/grief.yml

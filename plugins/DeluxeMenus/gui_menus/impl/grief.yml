@@ -1,0 +1,62 @@
+menu_title: ' &6» &8Выбор мира грифа'
+size: 45
+items:
+  # Заполнители.
+  'orange_pane':
+    material: orange_stained_glass_pane
+    slots:
+    - 1-7
+    - 37-43
+    display_name: ''
+  'gray_pane':
+    material: gray_stained_glass_pane
+    slots:
+    - 0
+    - 8
+    - 36
+    - 44
+    display_name: ''
+  # Выбор.
+  'grief-1':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzBkYWMyNTAxYzllNzU2NzY3ZjY5NDMzMjNhZDU5NTViNWE5NzViYjA5YmUxMjM2NGVmODBlYTNmMWNhN2IwNiJ9fX0=
+    slot: 20  
+    amount: 1
+    display_name: '&#FDBE00&lГ&#FDAA08&lР&#FC9610&lИ&#FC8319&lФ &#FB6F21&l#&#FB5B29&l1 &7(1.16.5+)'
+    lore:
+    - ''
+    - '  &7Онлайн: &#fdbe00%bungee_grief%/&#fc7c1b1&#fb6c226&#fb5b290'
+    - ''
+    click_commands:
+    - '[connect] grief-1'
+  'grief-2':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZmNTE4Y2RjYzMwZGE2ZTIxODMzZjNkOTAzNjZjMzcwM2MyN2EwMTcwYjkyOGZiMTViNWU1MTgxNmY0ZTE1ZSJ9fX0=
+    slot: 22 
+    amount: 2
+    display_name: '&#FDBE00&lГ&#FDAA08&lР&#FC9610&lИ&#FC8319&lФ &#FB6F21&l#&#FB5B29&l2 &7(1.16.5+)'
+    lore:
+    - ''
+    - '  &cТехнические работы.'
+    - ''
+    - ' &7Следите за новостями в нашем'
+    - ' &7Телеграм: &#FDBE00t&#FDB902.&#FDB404m&#FDAE06e&#FDA909/&#FCA40Br&#FC9F0De&#FC9A0Fa&#FC9411l&#FC8F13l&#FC8A16y&#FC8518w&#FC7F1Ao&#FC7A1Cr&#FC751El&#FB7020d&#FB6B23s&#FB6525d&#FB6027e&#FB5B29v'
+    - ''
+    - ' &7Приносим извинения за неудобства'
+    - ''
+    click_commands:
+    - '[message] §6ReallyWorldsDev §7» §cРежим недоступен. Подключайтесь на ГРИФ #1'
+  'grief-3':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzZmNTE4Y2RjYzMwZGE2ZTIxODMzZjNkOTAzNjZjMzcwM2MyN2EwMTcwYjkyOGZiMTViNWU1MTgxNmY0ZTE1ZSJ9fX0=
+    slot: 24
+    amount: 3
+    display_name: '&#FDBE00&lГ&#FDAA08&lР&#FC9610&lИ&#FC8319&lФ &#FB6F21&l#&#FB5B29&l3 &7(1.16.5+)'
+    lore:
+    - ''
+    - '  &cТехнические работы.'
+    - ''
+    - ' &7Следите за новостями в нашем'
+    - ' &7Телеграм: &#FDBE00t&#FDB902.&#FDB404m&#FDAE06e&#FDA909/&#FCA40Br&#FC9F0De&#FC9A0Fa&#FC9411l&#FC8F13l&#FC8A16y&#FC8518w&#FC7F1Ao&#FC7A1Cr&#FC751El&#FB7020d&#FB6B23s&#FB6525d&#FB6027e&#FB5B29v'
+    - ''
+    - ' &7Приносим извинения за неудобства'
+    - ''
+    click_commands:
+    - '[message] §6ReallyWorldsDev §7» §cРежим недоступен. Подключайтесь на ГРИФ #1'

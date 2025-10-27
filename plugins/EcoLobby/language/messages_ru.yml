@@ -1,0 +1,17 @@
+#
+# t.me/reallyworldsdev
+
+prefix: "&6ReallyWorldsDev &7»&f"
+no_permission: ""
+
+whitelist_kick: ""
+blacklist_kick: ""
+
+deny_chat: ""
+deny_commands: ""
+deny_break_blocks: ""
+deny_place_blocks: ""
+deny_interact_blocks: ""
+
+teleported_spawn: ""
+null_spawn: ""
